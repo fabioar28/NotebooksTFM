@@ -81,7 +81,7 @@ Cada notebook carga directamente los datasets desde GitHub y genera los resultad
 
 Los datasets utilizados se encuentran en un repositorio independiente:
 
-🔗 https://github.com/fabioar28/DatasetsTFM
+🔗 https://github.com/fabioar28/TFM_HelioAranda/tree/ccf7ce55aa44b4b81bcf49e94a41b77fd0df4c07/Data
 
 - **Reporte PE-04 (2011–2024).csv**  
   Información histórica de matrícula, certificación y deserción.
