@@ -96,4 +96,4 @@ Los datos han sido procesados y **anonimizados**, y se utilizan exclusivamente c
 
 Este repositorio tiene como objetivo **garantizar la reproducibilidad, transparencia y trazabilidad** de los resultados presentados en el Trabajo Fin de Máster, así como servir de referencia para futuros estudios en analítica educativa y toma de decisiones institucionales.
 
-Trabajo de Fin De Master Por **Helio Fabio Aranda** 
+Trabajo de Fin De Master Por **Helio Fabio Aranda Murillo** 
