@@ -1,6 +1,6 @@
-# Trabajo Fin de Máster – Modelado Predictivo de Deserción y Pertinencia (SENA)
+# Trabajo Fin de Máster – Clasificación de niveles de deserción y pertinencia en programas de formación titulada del SENA Regional Tolima, mediante aprendizaje automático
 
-Este repositorio contiene el código fuente, notebooks y datasets utilizados en el Trabajo Fin de Máster (TFM), orientado al **Clasificación de niveles de deserción y pertinencia en programas de formación titulada del SENA Regional Tolima, mediante aprendizaje automático** de los programas de formación del **SENA Regional Tolima**, a partir de información histórica consolidada entre 2011 y 2024.
+Este repositorio contiene el código fuente, notebooks y datasets utilizados en el Trabajo Fin de Máster (TFM), orientado a la **Clasificación de niveles de deserción y pertinencia en programas de formación titulada del SENA Regional Tolima, mediante aprendizaje automático** de los programas de formación del **SENA Regional Tolima**, a partir de información histórica consolidada entre 2011 y 2024.
 
 El proyecto sigue la metodología **CRISP-DM** y aplica técnicas de **aprendizaje automático supervisado** para apoyar la toma de decisiones institucionales.
 
