@@ -26,6 +26,8 @@ El desarrollo del proyecto se basa en la metodología **CRISP-DM**, cubriendo la
    - Red Neuronal Multicapa (MLP)
 5. **Evaluación**  
    Métricas de clasificación, matrices de confusión, análisis train vs test y curvas ROC/AUC multiclase.
+6. **Despliegue y visualización**  
+   Panel de visual analytics desarrollado en Power BI.
 
 ---
 
@@ -68,8 +70,8 @@ El uso de métricas macro permite una evaluación más equilibrada en escenarios
 
 Para reproducir el análisis completo:
 
-1. Ejecutar `EDA Reportes PE-04 del 2011 al 2024.ipynb`
-2. Ejecutar `EDA Panel_Matriz Pertinencia Industria 2011_2024.ipynb`
+1. Ejecutar en orden secuencial `EDA Reportes PE-04 del 2011 al 2024.ipynb`
+2. Ejecutar en orden secuencial `EDA Panel_Matriz Pertinencia Industria 2011_2024.ipynb`
 
 Cada notebook carga directamente los datasets desde GitHub y genera los resultados presentados en el TFM.
 
@@ -93,3 +95,5 @@ Los datos han sido procesados y **anonimizados**, y se utilizan exclusivamente c
 ## 📌 Nota final
 
 Este repositorio tiene como objetivo **garantizar la reproducibilidad, transparencia y trazabilidad** de los resultados presentados en el Trabajo Fin de Máster, así como servir de referencia para futuros estudios en analítica educativa y toma de decisiones institucionales.
+
+Trabajo de Fin De Master Por **Helio Fabio Aranda** 
